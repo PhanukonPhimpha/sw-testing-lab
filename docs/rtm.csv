@@ -1,0 +1,6 @@
+Requirement,TC-01,TC-02,TC-03,TC-04,TC-05,TC-06
+REQ-01,x,,,,,
+REQ-02,,x,x,,,
+REQ-03,,,,x,,
+REQ-04,,,,,x,
+REQ-05,,,,,,
